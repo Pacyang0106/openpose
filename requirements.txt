@@ -1,0 +1,4 @@
+# pyopenpose is built from the official OpenPose source with BUILD_PYTHON=ON.
+# Install into the SAME Python environment used to build pyopenpose.
+numpy>=1.23,<2
+opencv-python>=4.8,<5

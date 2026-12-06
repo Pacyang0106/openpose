@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共振之境 · OpenPose 動作與頻率</title>
+<link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
+</head>
+<body>
+<header><span>共振之境 <small> / BODY × SOUND</small></span><button id="fullscreen">全螢幕</button></header>
+<main>
+<p class="eyebrow">OPENPOSE / BODY_25 / 多人姿勢</p>
+<h1>讓身體，成為頻率。</h1>
+<p class="intro">在鏡頭前擺出指定動作，維持 0.6 秒，讓聲音與沙粒開始共振。</p>
+<p id="mode" class="banner" role="status">連接本機 OpenPose 服務中…</p>
+<div class="layout">
+<section class="visual">
+<div class="label"><span>克拉尼沙粒 · 預設節線模擬</span><span id="people">0 人</span></div>
+<canvas id="sand" aria-label="沙粒圖形預覽"></canvas>
+<div class="readout"><div><strong id="frequency">—</strong> Hz</div><span id="output">聲音未啟用</span></div>
+</section>
+<aside>
+<div class="camera"><img id="video" alt="" hidden><canvas id="skeleton" width="640" height="480" aria-label="OpenPose 人物關節點"></canvas></div>
+<p id="status" role="status">等待骨架資料</p>
+<button id="camera-reconnect" type="button">啟用／重新連接鏡頭</button>
+<div class="progress"><div id="progress"></div></div>
+<div id="presets"></div>
+<button id="sound" class="primary" aria-pressed="false">啟用聲音輸出</button>
+<label class="volume">輸出音量 <output id="volume-label">8%</output><input id="volume" type="range" min="1" max="50" value="8"></label>
+<details><summary>頻率與姿勢校正</summary>
+<p>先將實體板的共振頻率填入，再讓真人擺姿勢，選擇對應的「記錄姿勢」。</p>
+<form id="frequencies"><div id="fields"></div><button type="submit">儲存五組頻率</button></form>
+<p>目前模板為參考圖的骨架示意。真人記錄可取代各組模板。肩、肘與腕需清楚入鏡。</p>
+<div id="captures"></div>
+</details>
+<p id="notice" role="status"></p>
+</aside>
+</div>
+<footer>本機分析 · 影像不會上傳 <span>電腦音訊輸出 → 擴大機 → 振動器 → 克拉尼板</span></footer>
+</main>
+</body></html>

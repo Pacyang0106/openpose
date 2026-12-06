@@ -1,0 +1,9 @@
+{
+  "model": "CMU OpenPose BODY_25",
+  "bytes": 104715850,
+  "md5": "78287b57cf85fa89c03f1393d368e5b7",
+  "sha256": "44e3d7ebd8c8b62d4366d67127f1b562611a9e8fd0f4f3cdeeb4bb4a6ed12be6",
+  "original_model_definition": "https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/models/pose/body_25/pose_deploy.prototxt",
+  "weight_mirror": "https://huggingface.co/camenduru/openpose/resolve/main/models/pose/body_25/pose_iter_584000.caffemodel",
+  "verification": "MD5 matches upstream OpenPose CMakeLists.txt"
+}
